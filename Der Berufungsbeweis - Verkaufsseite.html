@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der Berufungsbeweis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0a0a0a; --paper:#ffffff; --muted:#6b6b6b; --line:#e6e6e6;
+    --dark:#0a0a0a; --darker:#000000; --accent:#ffffff;
+    --maxw:760px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Manrope',-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);
+    background:var(--paper);line-height:1.6;font-size:18px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  section{padding:72px 0}
+  h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-0.02em}
+  h1{font-size:clamp(34px,6vw,56px)}
+  h2{font-size:clamp(26px,4.4vw,38px);margin-bottom:18px}
+  h3{font-size:20px}
+  p{margin-bottom:16px}
+  .lead-lines p{margin-bottom:10px}
+  .muted{color:var(--muted)}
+  .eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+
+  /* HERO */
+  .hero{background:radial-gradient(1200px 600px at 50% -10%, #1c1c1c 0%, var(--darker) 60%);
+    color:#fff;text-align:center;padding:96px 0 84px}
+  .hero .eyebrow{color:#9a9a9a}
+  .hero h1{margin:18px 0 20px;color:#fff}
+  .hero p.sub{font-size:clamp(18px,2.4vw,22px);color:#cfcfcf;max-width:620px;margin:0 auto 34px}
+  .trust{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px;
+    font-size:14px;color:#9a9a9a}
+  .trust span{border:1px solid #2a2a2a;border-radius:999px;padding:6px 14px}
+
+  /* BUTTONS */
+  .btn{display:inline-block;background:#fff;color:#000;font-weight:800;font-size:18px;
+    text-decoration:none;padding:18px 34px;border-radius:12px;border:2px solid #fff;
+    transition:transform .12s ease, background .12s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.dark{background:#000;color:#fff;border-color:#000}
+  .btn.outline{background:transparent;color:#fff;border-color:#fff}
+  .cta-note{font-size:14px;color:#9a9a9a;margin-top:14px}
+  section.light .cta-note{color:var(--muted)}
+
+  /* GENERIC LIGHT SECTION */
+  .divider{height:1px;background:var(--line);max-width:var(--maxw);margin:0 auto}
+  .kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;
+    color:var(--muted);margin-bottom:12px}
+
+  /* PHASES */
+  .phases{display:grid;gap:16px;margin-top:26px}
+  .phase{border:1px solid var(--line);border-radius:16px;padding:24px 26px;background:#fafafa}
+  .phase .num{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .phase h3{margin:6px 0 8px;font-size:22px}
+  .phase p{margin:0;color:#333}
+
+  /* WHAT YOU GET */
+  .get{list-style:none;margin-top:20px;display:grid;gap:14px}
+  .get li{display:flex;gap:14px;align-items:flex-start;font-size:18px}
+  .get .tick{flex:0 0 26px;height:26px;border-radius:50%;background:#000;color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;margin-top:2px}
+
+  /* TESTIMONIAL PLACEHOLDER */
+  .testi{border:2px dashed var(--line);border-radius:16px;padding:34px;text-align:center;color:var(--muted)}
+
+  /* GUARANTEE */
+  .guarantee{background:#0a0a0a;color:#fff;border-radius:20px;padding:40px 36px}
+  .guarantee h2{color:#fff}
+  .guarantee p{color:#d7d7d7}
+  .badge{display:inline-block;border:1px solid #2a2a2a;border-radius:999px;padding:6px 14px;
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#9a9a9a;margin-bottom:16px}
+
+  /* FINAL CTA */
+  .final{background:radial-gradient(1000px 500px at 50% 120%, #1c1c1c 0%, var(--darker) 60%);
+    color:#fff;text-align:center}
+  .final h2{color:#fff}
+  .final p{color:#cfcfcf;max-width:600px;margin-left:auto;margin-right:auto}
+  .price{font-size:40px;font-weight:800;color:#fff;margin:8px 0 4px}
+
+  footer{padding:40px 0;text-align:center;color:var(--muted);font-size:14px}
+  footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+
+  .story p{color:#2a2a2a}
+  strong{font-weight:800}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Der Berufungsbeweis</div>
+    <h1>Deine Berufung ist kein Bauchgefühl. Sie ist ein Beweis.</h1>
+    <p class="sub">In 2 Wochen weißt du, wofür du wirklich gemacht bist. Schwarz auf weiß. Hergeleitet aus deiner eigenen Lebensgeschichte.</p>
+    <a class="btn" data-cta href="#kaufen">Jetzt den Berufungsbeweis holen</a>
+    <div class="trust">
+      <span>Ausfüllbares Workbook, 20 Seiten</span>
+      <span>Ergebnis in ~2 Wochen</span>
+      <span>Geld-zurück-Garantie</span>
+    </div>
+  </div>
+</header>
+
+<!-- LEAD -->
+<section class="light">
+  <div class="wrap lead-lines">
+    <h2>Kennst du das Ziehen am Sonntagabend?</h2>
+    <p>Der Tag war frei. Aber im Kopf läuft schon der Montag.</p>
+    <p>Das gleiche Büro. Die gleichen Aufgaben. Das gleiche Gesicht im Meeting.</p>
+    <p>Von außen passt alles. Der Job ist sicher, das Gehalt kommt pünktlich, andere hätten gern, was du hast. Und trotzdem fühlst du dich leer.</p>
+    <p>Du hast auch schon gesucht. Bücher über Berufung. Videos über Purpose. Die Ikigai-Grafik mit den 4 Kreisen. Zwei, drei Persönlichkeitstests.</p>
+    <p>Und was ist hängengeblieben? „Irgendwas mit Menschen.“ „Irgendwas Kreatives.“ Nichts, mit dem du morgen etwas anfangen kannst.</p>
+    <p>Das liegt nicht daran, dass dir Wissen fehlt. Davon hast du längst zu viel. Dir fehlen zwei Dinge. Ein klarer Weg. Und jemand, der dir wirklich zuhört.</p>
+    <p>Eigentlich bräuchtest du einen Partner. Einen, der nachfragt, bis es ehrlich wird. Aber ein Mensch ist nie zu 100% aufmerksam. Er ist nicht immer da. Und bei einem Menschen sagst du selten die ganze Wahrheit.</p>
+    <p>Also drehst du dich weiter im Kreis. Und die leise Angst wächst, dass du mit 45 immer noch hier sitzt und nie herausgefunden hast, wofür du eigentlich da bist.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- STORY -->
+<section class="light story">
+  <div class="wrap">
+    <div class="kicker">Wie das entstanden ist</div>
+    <h2>Ich habe fast 10 Jahre lang das Falsche gemacht. Dann habe ich es umgedreht.</h2>
+    <p>Ich wollte Mediengestalter werden. 50 Bewerbungen raus, 2 Antworten zurück. Eine Absage, ein Gruppengespräch mit 20 Leuten, nicht genommen. Der eine Weg, auf den ich gesetzt hatte, war zu.</p>
+    <p>Danach kam alles, nur nicht meins. Ausbildung zum Verkäufer, weil ich etwas schwarz auf weiß haben sollte. Dachdecker angefangen, abgebrochen. Qualitätsmanager. Maschinen- und Anlagenführer. Lange geblieben, tief unzufrieden.</p>
+    <p>Und dann Etsy. Zum ersten Mal seit Jahren bin ich aufgegangen. Das war nicht nur ein Job. Das war ich.</p>
+    <p>Als der Shop einbrach, wollte ich nicht wieder ins nächste Zufalls-Ding stolpern. Also habe ich mein ganzes Leben aufgeschrieben. Jeden Ort, jeden Job, jedes Hobby, jeden Erfolg, jeden Fehler.</p>
+    <p>Und dann wurde ein Muster sichtbar. Immer wenn ich etwas Eigenes gestalten konnte, bin ich aufgeblüht. Immer wenn ich nur eine Funktion in einer fremden Maschine war, bin ich leer geworden.</p>
+    <p>Die Antwort lag die ganze Zeit in meiner eigenen Geschichte. Ich hatte sie nur nie an einem Ort gesammelt und angeschaut. Genau daraus ist der Berufungsbeweis entstanden.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TESTIMONIALS -->
+<section class="light">
+  <div class="wrap">
+    <div class="kicker">Stimmen</div>
+    <div class="testi">
+      <p>Hier kommen die ersten Kundenstimmen rein. Am stärksten wirkt jemand, der die konkrete Tätigkeit nennt, die der Beweis ihm gegeben hat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER / PHASES -->
+<section class="light">
+  <div class="wrap">
+    <div class="kicker">So funktioniert es</div>
+    <h2>Dein ganzes Leben als Beweis, ausgewertet bis auf eine einzige Tätigkeit</h2>
+    <p class="muted">Ein ausfüllbares Workbook mit 20 Seiten und einem fertigen KI-Prompt. Es führt dich in 3 Phasen von „keine Ahnung“ zu einer klaren Antwort.</p>
+    <div class="phases">
+      <div class="phase">
+        <div class="num">Phase 1</div>
+        <h3>Ausschütten</h3>
+        <p>9 Arbeitsblätter ziehen deine Geschichte systematisch aus dir heraus. Du musst nicht wissen, wo du anfangen sollst. Du füllst einfach Feld für Feld.</p>
+      </div>
+      <div class="phase">
+        <div class="num">Phase 2</div>
+        <h3>Verdichten</h3>
+        <p>Drei Übungen filtern aus dem Rohmaterial deine Werte, deine echten Stärken und das, was dir Energie gibt. So siehst du zum ersten Mal dein Muster, statt nur einzelner Erinnerungen.</p>
+      </div>
+      <div class="phase">
+        <div class="num">Phase 3</div>
+        <h3>Beweisen</h3>
+        <p>Du kopierst den mitgelieferten Prompt, lädst dein Workbook hoch, und die KI leitet daraus genau eine Tätigkeit her. Wie einen mathematischen Beweis. Sie ist der Zuhörer, den es im echten Leben nicht gibt. Sie lenkt nie ab, wertet nicht und vergisst nichts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="light">
+  <div class="wrap">
+    <div class="kicker">Was du am Ende hast</div>
+    <h2>Kein „irgendwas mit Menschen“. Eine echte Antwort.</h2>
+    <ul class="get">
+      <li><span class="tick">✓</span><div><strong>Eine konkret benannte Tätigkeit.</strong> Ein echter Beruf mit klarem Alltag, kein Sammelbegriff.</div></li>
+      <li><span class="tick">✓</span><div><strong>Eine nachvollziehbare Begründung.</strong> Für jeden Schritt gibt es einen Beleg aus deinem eigenen Leben.</div></li>
+      <li><span class="tick">✓</span><div><strong>Die 2 nächstliegenden Alternativen</strong> und warum sie ausgeschieden sind.</div></li>
+      <li><span class="tick">✓</span><div><strong>Die ehrlichste Bestandsaufnahme deines Lebens,</strong> die du je gemacht hast.</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="light">
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="badge">Ehrlich-gearbeitet-Garantie</div>
+      <h2>Du gehst kein Risiko.</h2>
+      <p>Füll alle Übungen ehrlich aus und lass den Beweis laufen. Wenn du am Ende keine klare, konkret benannte Berufung schwarz auf weiß hast, schreib mir. Dann bekommst du dein Geld zurück.</p>
+      <p>Das Risiko liegt bei mir. Deine Aufgabe ist nur, ehrlich zu sein. Und selbst im schlechtesten Fall hast du dich 2 Wochen lang so intensiv mit dir selbst beschäftigt wie nie zuvor. Diesen Teil kann dir keiner mehr nehmen.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="kaufen">
+  <div class="wrap">
+    <h2>Am Ende der 2 Wochen weißt du, wohin. Und du hast es dir selbst bewiesen.</h2>
+    <p>Stell dir den nächsten Sonntagabend vor. Nicht mit dem Ziehen im Magen, sondern mit einer klaren Richtung im Kopf. Du musst deinen Job nicht morgen kündigen. Aber du weißt endlich, worauf du zugehst.</p>
+    <div class="price" data-price>[DEIN PREIS]</div>
+    <p class="muted" style="color:#9a9a9a;margin-bottom:26px">Einmalzahlung. Sofortiger Download.</p>
+    <a class="btn" data-cta href="#">Jetzt den Berufungsbeweis holen</a>
+    <div class="cta-note">Sichere Zahlung über Gumroad. Geld-zurück-Garantie.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Der Berufungsbeweis &nbsp;·&nbsp; <a href="https://rehmo.substack.com" target="_blank" rel="noopener">Newsletter</a> &nbsp;·&nbsp; <a href="https://xrehmo.gumroad.com" target="_blank" rel="noopener">Gumroad</a></p>
+  </div>
+</footer>
+
+<!-- ====== KONFIGURATION: hier deine 2 Werte eintragen ====== -->
+<script>
+  // 1) Deinen Gumroad-Produktlink hier einsetzen:
+  const GUMROAD_URL = "https://xrehmo.gumroad.com/l/DEIN-PRODUKT";
+  // 2) Deinen Preis hier einsetzen (z.B. "19 €"):
+  const PREIS = "[DEIN PREIS]";
+
+  document.querySelectorAll('[data-cta]').forEach(a => a.setAttribute('href', GUMROAD_URL));
+  document.querySelectorAll('[data-price]').forEach(e => e.textContent = PREIS);
+</script>
+<!-- Optional: Gumroad-Overlay (Checkout öffnet sich auf der Seite statt weiterzuleiten).
+     Dazu diese Zeile aktivieren und den CTA-Links die Klasse "gumroad-button" geben:
+<script src="https://gumroad.com/js/gumroad.js"></script>
+-->
+</body>
+</html>
